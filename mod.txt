@@ -1,10 +1,10 @@
 {
 	"name": "Localization Fixes",
-	"description": "Fixes errors and changes some localization.",
+	"description": "Fixes errors and improves the English localization.",
 	"author": "s",
 	"color": "1 0 1",
 	"contact": "https://github.com/scubamaster98/Localization-Fixes",
-	"version": "1.18",
+	"version": "19",
 	"updates": [
 		{
 			"identifier" : "locfixes",
